@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maataraenterprise669-dotcom.github.io/MAA--TARA--ENTERPRISE/sitemap.xml
